@@ -738,7 +738,7 @@ export const lineup = [
  */
 export const heroSlides: { name: string; href: string; img: string; video?: string; verb: 0 | 1 | 2; pos?: string; fit?: 'contain' | 'frame'; ratio?: number }[] = [
   { name: 'Fiber Laser Cutting', href: productHref('fiber-laser-cutting-machine'), img: '/home/hero/laser.jpg', verb: 0, fit: 'contain' },
-  { name: 'CNC Press Brake', href: productHref('cnc-press-brake-machine'), img: '/home/hero/press-brake.jpg', verb: 1, pos: '30% 45%' },
+  { name: 'CNC Press Brake', href: productHref('cnc-press-brake-machine'), img: '/home/hero/press-brake-red.jpg', verb: 1, pos: '30% 45%' },
   { name: 'Laser Welding', href: productHref('fiber-laser-welding-machine-main'), img: '/home/hero/welding.jpg', verb: 2, pos: '78% 55%' },
   { name: 'Shearing Machine', href: productHref('shearing-machine'), img: '/home/hero/shearing.jpg', verb: 0, fit: 'frame', ratio: 1052 / 622 },
 ];

@@ -887,7 +887,7 @@ export const seriesExtras: Record<string, Partial<Node>> = {
       {
         title: 'Level rams, even off-centre',
         text: 'An electro-hydraulic servo system keeps the rams level across both machines, including when the load sits to one side — the usual trouble with long, unevenly loaded parts. CNC crowning works the correction out from the deflection of ram and table together, so a long bend holds one angle end to end.',
-        img: '/products/series/iconic-series/f2.jpg',
+        img: '/products/series/iconic-series/f2-red.jpg',
         ratio: 1.601,
         layout: 'split',
         points: ['Delem, ESA or Cybelec control with 2D and 3D programming', 'Imported ball screws and linear guides on the X axis', 'Servo and synchronous belt back-gauge drive', 'Frame tempered after welding to release stress'],
@@ -902,7 +902,7 @@ export const seriesExtras: Record<string, Partial<Node>> = {
       {
         title: 'Built to stay in line',
         text: 'The frame is welded in one piece and then tempered to take the stress out of the weld, shot blasted and given an anti-rust coat before paint. That is the part of a press brake nobody sees and the reason a bed is still true after years of heavy work.',
-        img: '/products/series/nc-press-brake/f1.jpg',
+        img: '/products/series/nc-press-brake/f1-red.jpg',
         ratio: 2.372,
       },
       {
