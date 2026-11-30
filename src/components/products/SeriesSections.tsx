@@ -39,8 +39,13 @@ export function CinemaHero({ node }: { node: Node }) {
         </div>
       ) : (
         <div className="relative mx-auto mt-[clamp(12px,2.5vh,32px)] w-full max-w-[min(1480px,calc((100svh-var(--hdr)-360px)*2.4))] px-[clamp(8px,3vw,40px)]">
-          <div className="relative aspect-[24/10] overflow-hidden rounded-[28px] max-md:aspect-[4/3]">
-            <Parallax amount={4} scale={[1.08, 1]} className="absolute inset-0">
+          <div
+            className={clsx(
+              'relative overflow-hidden rounded-[28px]',
+              node.heroFit === 'contain' ? 'aspect-[3/2] bg-[#0b0b0d] max-md:aspect-[4/3]' : 'aspect-[24/10] max-md:aspect-[4/3]',
+            )}
+          >
+            <Parallax amount={node.heroFit === 'contain' ? 0 : 4} scale={node.heroFit === 'contain' ? [1, 1] : [1.08, 1]} className="absolute inset-0">
               {node.heroVideo ? (
                 <video
                   src={node.heroVideo}
@@ -51,13 +56,22 @@ export function CinemaHero({ node }: { node: Node }) {
                   playsInline
                   preload="metadata"
                   aria-label={node.name}
-                  className="size-full object-cover"
+                  className={clsx('size-full', node.heroFit === 'contain' ? 'object-contain' : 'object-cover')}
                 />
               ) : (
-                <Image src={node.heroImg!} alt={node.name} fill preload sizes="100vw" className="object-cover" />
+                <Image
+                  src={node.heroImg!}
+                  alt={node.name}
+                  fill
+                  preload
+                  sizes="100vw"
+                  className={node.heroFit === 'contain' ? 'object-contain' : 'object-cover'}
+                />
               )}
             </Parallax>
-            <div aria-hidden className="absolute inset-0 bg-[linear-gradient(180deg,transparent_55%,rgba(11,11,13,.65)_100%)]" />
+            {node.heroFit !== 'contain' && (
+              <div aria-hidden className="absolute inset-0 bg-[linear-gradient(180deg,transparent_55%,rgba(11,11,13,.65)_100%)]" />
+            )}
           </div>
         </div>
       )}

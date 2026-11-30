@@ -34,6 +34,7 @@ export const seriesExtras: Record<string, Partial<Node>> = {
         ratio: 2.021,
       },
     ],
+    samples: ['/products/series/t2-series/sample1.jpg'],
     tables: [
       {
         title: 'Technical Parameters',
@@ -388,6 +389,7 @@ export const seriesExtras: Record<string, Partial<Node>> = {
         ratio: 1.78,
       },
     ],
+    samples: ['/products/series/ga-series/sample1.webp'],
     tables: [
       {
         title: 'Technical Parameters',
@@ -597,7 +599,7 @@ export const seriesExtras: Record<string, Partial<Node>> = {
         ratio: 2.37,
       },
     ],
-    samples: ['/products/series/lnr-series/sample1.jpg'],
+    samples: ['/products/series/lnr-series/sample1.png'],
     tables: [
       {
         title: 'Technical Parameters',
@@ -638,7 +640,7 @@ export const seriesExtras: Record<string, Partial<Node>> = {
         ratio: 2.37,
       },
     ],
-    samples: ['/products/series/gar-series/sample1.jpg'],
+    samples: ['/products/series/lnr-series/sample1.png'],
     tables: [
       {
         title: 'Technical Parameters',
@@ -832,6 +834,12 @@ export const seriesExtras: Record<string, Partial<Node>> = {
   'cnc-press-brake': {
     heroImg: '/products/series/cnc-press-brake/hero.jpg',
     apps: ['Sheet Metal Work', 'Control Panel Mfg', 'Steel Furniture', 'Elevators', 'Automobile Industries', 'Heavy Fabrication', 'Agriculture Machinery Mfg', 'Road Construction Machinery Mfg'],
+    samples: [
+      '/products/series/cnc-press-brake/sample1.webp',
+      '/products/series/cnc-press-brake/sample2.webp',
+      '/products/series/cnc-press-brake/sample3.webp',
+      '/products/series/cnc-press-brake/sample4.webp',
+    ],
     features: [
       {
         title: 'Tooling that changes in minutes',
@@ -853,7 +861,8 @@ export const seriesExtras: Record<string, Partial<Node>> = {
 
   // the three trims share one platform, one tooling system and one spec table
   ...Object.fromEntries(['excellent-series', 'elite-series', 'edge-series'].map((slug) => [slug, {
-    heroImg: '/products/series/cnc-press-brake/hero.jpg',
+    heroImg: `/products/series/${slug === 'elite-series' || slug === 'excellent-series' || slug === 'edge-series' ? slug : 'cnc-press-brake'}/hero.jpg`,
+    heroFit: 'contain' as const,
     highlights: [['Tonnage', '300 - 1200T'], ['Axis', '4, 5, 7 & 9'], ['Energy saving', '60%']] as [string, string][],
     apps: ['Sheet Metal Work', 'Control Panel Mfg', 'Steel Furniture', 'Elevators', 'Automobile Industries', 'Heavy Fabrication'],
     features: [
@@ -875,7 +884,8 @@ export const seriesExtras: Record<string, Partial<Node>> = {
   }])),
 
   'iconic-series': {
-    heroImg: '/products/series/iconic-series/hero.jpg',
+    heroImg: '/products/series/iconic-series/hero-neon.jpg',
+    heroFit: 'contain',
     apps: ['Heavy Fabrication', 'Steel Structures', 'Road Construction Machinery Mfg', 'Sheet Metal Work'],
     features: [
       {
@@ -896,27 +906,28 @@ export const seriesExtras: Record<string, Partial<Node>> = {
   },
 
   'nc-press-brake': {
-    heroImg: '/products/series/nc-press-brake/hero.jpg',
+    heroImg: '/products/series/nc-press-brake/hero-studio.jpg',
+    heroFit: 'contain',
     apps: ['Sheet Metal Work', 'Control Panel Mfg', 'Steel Furniture', 'Job Work', 'Agriculture Machinery Mfg', 'Automobile Industries'],
     features: [
       {
         title: 'Built to stay in line',
         text: 'The frame is welded in one piece and then tempered to take the stress out of the weld, shot blasted and given an anti-rust coat before paint. That is the part of a press brake nobody sees and the reason a bed is still true after years of heavy work.',
-        img: '/products/series/nc-press-brake/f1-red.jpg',
-        ratio: 2.372,
+        img: '/products/series/nc-press-brake/f1-factory.jpg',
+        ratio: 4 / 3,
       },
       {
         title: 'Two axes, programmed at the machine',
         text: 'Estun E21 / E200P or Delem DA41s control the X-axis back gauge and the Y-axis bend depth through servo motors, with repeatability you can set a batch by. A V-axis compensation option is available where the part shape calls for it.',
-        img: '/products/series/nc-press-brake/f2.jpg',
+        img: '/products/series/nc-press-brake/f2-cybelec.png',
         ratio: 1.451,
         layout: 'split',
       },
       {
         title: 'Rexroth hydraulics, Schneider electrics',
         text: 'The integrated Bosch Rexroth hydraulic system switches to the slow bending speed by itself as the ram reaches the sheet. Variable-frequency hydraulic control keeps that changeover smooth rather than abrupt, and the electrical side is Schneider throughout.',
-        img: '/products/series/nc-press-brake/f3.jpg',
-        ratio: 2.372,
+        img: '/products/series/nc-press-brake/f3-display.png',
+        ratio: 2.373,
       },
     ],
   },

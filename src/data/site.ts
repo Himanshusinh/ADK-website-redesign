@@ -30,6 +30,8 @@ export type Node = {
   cutout?: string;
   /** full-bleed photo behind the dark hero (used when there is no cutout) */
   heroImg?: string;
+  /** 'contain' shows the whole photo without crop/vignette (studio product shots) */
+  heroFit?: 'cover' | 'contain';
   /** looping clip shown in place of `heroImg` (which becomes its poster) */
   heroVideo?: string;
   /** feature panels shown under the hero: close-up image + short explanation */
@@ -197,6 +199,7 @@ export const productTree: Node[] = [
             heroImg: '/products/series/e-ii/front.jpg',
             imgs: ['/products/series/e-ii/front.jpg', '/products/series/e-ii/side.jpg'],
             highlights: [['Working area', '3000 × 1500 mm'], ['Speed', '120 m/min'], ['Accuracy', '±0.03 mm'], ['Machine capacity', 'Up to 12 kw']],
+            samples: ['/products/series/gh-series/sample1.webp'],
             features: [
               {
                 title: 'Precision Assurance',
@@ -272,13 +275,13 @@ export const productTree: Node[] = [
         desc: ['New EU streamlined design. The press brake adopt the latest high-frequency hydraulic control technology, which is faster, more efficient and more stable.'],
         highlights: [['Tonnage', '40T – 800T'], ['Axis', '4, 5, 7 & 9'], ['Energy saving', '60%']],
         children: [
-          series('excellent-series', 'Excellent Series', '/products/series/cnc-press-brake/hero.jpg'),
-          series('elite-series', 'Elite Series', '/products/series/cnc-press-brake/hero.jpg'),
-          series('edge-series', 'Edge Series', '/products/series/cnc-press-brake/hero.jpg'),
+          series('excellent-series', 'Excellent Series', '/products/series/excellent-series/hero.jpg'),
+          series('elite-series', 'Elite Series', '/products/series/elite-series/hero.jpg'),
+          series('edge-series', 'Edge Series', '/products/series/edge-series/hero.jpg'),
           {
             slug: 'iconic-series',
             name: 'Iconic Series',
-            img: '/products/series/iconic-series/hero.jpg',
+            img: '/products/series/iconic-series/hero-neon.jpg',
             sheetOnRequest: true,
             desc: [
               'Two press brakes set up as one line. Run them together on a single long workpiece, or split them and run two jobs at once when the schedule calls for it.',
@@ -365,7 +368,7 @@ export const productTree: Node[] = [
       {
         slug: 'nc-press-brake',
         name: 'NC Press Brake',
-        img: '/products/series/nc-press-brake/hero.jpg',
+        img: '/products/series/nc-press-brake/hero-studio.jpg',
         desc: ['The entire EU streamlined design, heat treatment frame, high rigidity workbench, optional mechanical compensation device for precise bending.'],
         highlights: [['Tonnage', '40T – 500T'], ['Hydraulics', 'Bosch Rexroth'], ['Controller', 'Estun / Delem']],
         lists: [
@@ -738,7 +741,7 @@ export const lineup = [
  */
 export const heroSlides: { name: string; href: string; img: string; video?: string; verb: 0 | 1 | 2; pos?: string; fit?: 'contain' | 'frame'; ratio?: number }[] = [
   { name: 'Fiber Laser Cutting', href: productHref('fiber-laser-cutting-machine'), img: '/home/hero/laser.jpg', verb: 0, fit: 'contain' },
-  { name: 'CNC Press Brake', href: productHref('cnc-press-brake-machine'), img: '/home/hero/press-brake-red.jpg', verb: 1, pos: '30% 45%' },
+  { name: 'CNC Press Brake', href: productHref('cnc-press-brake-machine'), img: '/home/hero/press-brake-factory.jpg', verb: 1, pos: '40% 50%' },
   { name: 'Laser Welding', href: productHref('fiber-laser-welding-machine-main'), img: '/home/hero/welding.jpg', verb: 2, pos: '78% 55%' },
   { name: 'Shearing Machine', href: productHref('shearing-machine'), img: '/home/hero/shearing.jpg', verb: 0, fit: 'frame', ratio: 1052 / 622 },
 ];
