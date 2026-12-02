@@ -4,6 +4,7 @@ import { company, maps } from '@/data/site';
 import { tel } from '@/lib/utils';
 import { PageStart } from '@/components/shared/PageStart';
 import { InquiryForm } from '@/components/shared/InquiryForm';
+import { IndiaMap } from '@/components/contact/IndiaMap';
 import { Split } from '@/components/motion/Split';
 import { Reveal } from '@/components/motion/Reveal';
 
@@ -19,14 +20,11 @@ export default function ContactPage() {
   return (
     <>
       <PageStart>
-      <section className="sec bg-white text-ink">
-        <div className="wrap grid items-start gap-[clamp(40px,6vw,100px)] lg:grid-cols-2">
-          <div>
-            <Split as="h1" className="title-xl">Talk to an ADK expert</Split>
-            <Reveal as="p" className="lead mt-[22px] mb-9 text-muted">
-              Feel free to contact us via phone or email anytime if you have any questions or need help!
-            </Reveal>
-            <div className="grid gap-3.5 sm:grid-cols-2">
+      <section className="sec text-ink !pt-[clamp(40px,5vw,72px)]">
+        <div className="wrap grid items-start gap-[clamp(36px,5vw,72px)] lg:grid-cols-2">
+          <div className="animate-rise mx-auto w-full max-w-[480px] lg:mx-0 lg:max-w-none lg:sticky lg:top-[110px]">
+            <IndiaMap />
+            <div className="mt-8 grid gap-3.5 sm:grid-cols-2">
               {info.map(({ Icon, title, body }, i) => (
                 <Reveal key={title} delay={(i % 2) * 0.08} className="flex gap-4 rounded-[18px] bg-paper p-[22px] ring-1 ring-line">
                   <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-brand/10 text-brand">
@@ -41,7 +39,7 @@ export default function ContactPage() {
             </div>
           </div>
           <Reveal className="rounded-[28px] bg-white p-[clamp(26px,3.5vw,48px)] shadow-[0_40px_80px_-40px_rgba(17,17,20,.25)] ring-1 ring-line lg:sticky lg:top-[110px]">
-            <h2 className="title-lg mb-[26px]">Send us your requirement</h2>
+            <h1 className="title-lg mb-[26px]">Send us your requirement</h1>
             <InquiryForm tone="paper" />
           </Reveal>
         </div>

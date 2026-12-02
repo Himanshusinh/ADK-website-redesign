@@ -21,7 +21,7 @@ export function ClientsStrip() {
     <section className="sec bg-white text-ink">
       <div className="wrap mb-[clamp(40px,5vw,70px)] max-w-[900px] text-center">
         <Sweep className="title-xl">
-          750+ happy customers, from job shops to <span className="accent">ISRO</span>
+          850+ happy customers, from job shops to <span className="accent">ISRO</span>
         </Sweep>
       </div>
       <div className="mb-[60px] grid gap-4 [mask-image:linear-gradient(90deg,transparent,#000_10%,#000_90%,transparent)]">

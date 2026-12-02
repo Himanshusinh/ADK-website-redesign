@@ -10,8 +10,8 @@ import { reducedMotion } from '@/components/motion/gsap';
 
 const trust = [
   ['16+', 'Years of experience'],
-  ['750+', 'Happy customers'],
-  ['850+', 'Machines installed'],
+  ['850+', 'Happy customers'],
+  ['950+', 'Machines installed'],
 ];
 
 function Verb({ on, children }: { on: boolean; children: ReactNode }) {

@@ -111,7 +111,7 @@ export const maps = [
 
 export const stats = [
   { value: 16, suffix: '+', label: 'Years Of Experience' },
-  { value: 750, suffix: '+', label: 'Happy Customer' },
+  { value: 850, suffix: '+', label: 'Happy Customer' },
   { value: 50, suffix: '+', label: 'Team' },
 ];
 

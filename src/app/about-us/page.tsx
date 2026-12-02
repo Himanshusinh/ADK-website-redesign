@@ -32,21 +32,41 @@ export default function AboutPage() {
   return (
     <>
       <PageStart>
-      <section className="sec bg-white text-ink">
-        <div className="wrap grid items-start gap-[clamp(32px,6vw,110px)] lg:grid-cols-[1fr_1.05fr]">
-          <div>
-            <Split as="h1" className="title-xl">Shaping the future of sheet metal industries</Split>
+      <section className="sec bg-white text-ink !pt-0">
+        <div className="relative">
+          <Reveal className="relative aspect-[21/9] overflow-hidden bg-paper-2 max-md:aspect-[4/3]">
+            <Image
+              src="/shared/about/team-group.webp"
+              alt="The ADK Engineering team at the tenth anniversary celebration"
+              fill
+              preload
+              sizes="100vw"
+              className="object-cover"
+            />
+            <div
+              aria-hidden
+              className="absolute inset-0 bg-[linear-gradient(180deg,transparent_50%,rgba(11,11,13,.35)_100%)]"
+            />
+          </Reveal>
+
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 z-10 flex translate-y-1/2 justify-center px-[clamp(14px,3vw,40px)]">
+            <h1 className="pointer-events-auto whitespace-nowrap bg-brand px-[clamp(18px,2.8vw,44px)] py-[clamp(12px,1.4vw,20px)] text-center font-display text-[clamp(15px,2.15vw,34px)] leading-none font-semibold tracking-[-0.02em] text-white">
+              Shaping the future of sheet metal industries
+            </h1>
           </div>
-          <div>
-            <FillText className="mb-7 text-[clamp(18px,1.6vw,24px)] leading-[1.4] font-medium tracking-[-0.015em]">{about.intro[0]}</FillText>
+        </div>
+
+        <div className="wrap mt-[clamp(52px,7vw,96px)]">
+          <div className="grid gap-x-[clamp(32px,5vw,80px)] gap-y-5 lg:grid-cols-2">
+            <FillText className="text-[clamp(18px,1.6vw,24px)] leading-[1.4] font-medium tracking-[-0.015em] lg:col-span-2">
+              {about.intro[0]}
+            </FillText>
             {about.intro.slice(1).map((p) => (
-              <Reveal as="p" key={p} className="lead mt-4 text-muted">
+              <Reveal as="p" key={p} className="lead text-muted">
                 {p}
               </Reveal>
             ))}
           </div>
-        </div>
-        <div className="wrap">
           <Stats />
         </div>
       </section>
