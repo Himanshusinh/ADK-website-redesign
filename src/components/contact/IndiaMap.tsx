@@ -5,7 +5,7 @@ import { company } from '@/data/site';
 import { INDIA_PATH } from './indiaPath';
 
 /** Pin positions projected onto the India path viewBox (0 0 400 480). */
-const pins = [
+const pins: { name: string; x: number; y: number; hq?: boolean }[] = [
   { name: 'Ahmedabad', x: 67.2, y: 217.2, hq: true },
   { name: 'Surat', x: 70.5, y: 241.3 },
   { name: 'Mumbai', x: 71.1, y: 268.5 },
@@ -16,10 +16,10 @@ const pins = [
   { name: 'Bhopal', x: 130.1, y: 214.1 },
   { name: 'Nagpur', x: 151.9, y: 241.6 },
   { name: 'Jaipur', x: 109.0, y: 166.6 },
-] as const;
+];
 
 export function IndiaMap({ className }: { className?: string }) {
-  const branches = new Set(company.branches);
+  const branches = new Set<string>(company.branches);
   const shown = pins.filter((p) => p.hq || branches.has(p.name));
 
   return (
