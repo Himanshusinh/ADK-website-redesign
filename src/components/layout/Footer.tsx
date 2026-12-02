@@ -34,13 +34,15 @@ export function Footer() {
 
       <div className="wrap grid gap-10 pt-[70px] pb-[50px] md:grid-cols-2 xl:grid-cols-[1.3fr_.8fr_1.1fr_1.3fr]">
         <div>
-          <Image
-            src="/brand/adk-logo-light.png"
-            alt="ADK Engineering PVT LTD"
-            width={1201}
-            height={450}
-            className="mb-[22px] h-12 w-auto object-contain"
-          />
+          <span className="mb-[22px] inline-flex border-b border-current pb-[3px]">
+            <Image
+              src="/brand/adk-logo-light.png"
+              alt="ADK Engineering PVT LTD"
+              width={1201}
+              height={450}
+              className="h-12 w-auto object-contain"
+            />
+          </span>
           <p className="max-w-[34ch] text-[14.5px] leading-relaxed text-muted">{company.goal}</p>
           <div className="mt-[26px] flex gap-2.5">
             {company.socials.map((s) => {
