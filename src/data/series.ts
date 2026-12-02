@@ -850,7 +850,8 @@ export const seriesExtras: Record<string, Partial<Node>> = {
   },
 
   'gantry-type': {
-    heroImg: '/products/series/gantry-type/hero.jpg',
+    heroImg: '/products/series/gantry-type/hero-studio.jpg',
+    heroFit: 'contain',
     features: [
       {
         title: 'Driven from both rails',
@@ -871,7 +872,8 @@ export const seriesExtras: Record<string, Partial<Node>> = {
   },
 
   'table-type': {
-    heroImg: '/products/series/table-type/hero.jpg',
+    heroImg: '/products/series/table-type/hero-studio.jpg',
+    heroFit: 'contain',
     features: [
       {
         title: 'Controller within reach of the plate',
@@ -1008,7 +1010,8 @@ export const seriesExtras: Record<string, Partial<Node>> = {
   },
 
   'panel-bender': {
-    heroImg: '/products/series/panel-bender/hero.jpg',
+    heroImg: '/products/series/panel-bender/hero-studio.jpg',
+    heroFit: 'contain',
     apps: ['Control Panel Mfg', 'Steel Furniture', 'Elevators', 'Sheet Metal Work', 'Automobile Industries', 'Food Machinery Mfg'],
     features: [
       {

@@ -142,8 +142,8 @@ const IMG = {
   cleanSample: '/products/thumbs/cnc-fiber-laser-welding-machines/07.webp',
   cleanSample2: '/products/thumbs/cnc-fiber-laser-welding-machines/08.webp',
   weldRobot: '/products/thumbs/newly-launched-products/3d-fiber-laser-welding-machine-robot.webp',
-  gantry: '/products/thumbs/cnc-plasma-cutting-machine/gantry-type/gantry-type.webp',
-  tableType: '/products/thumbs/cnc-plasma-cutting-machine/table-type/table-type.webp',
+  gantry: '/products/thumbs/cnc-plasma-cutting-machine/gantry-type/gantry-type-studio.jpg',
+  tableType: '/products/thumbs/cnc-plasma-cutting-machine/table-type/table-type-studio.jpg',
   portable: '/products/thumbs/cnc-plasma-cutting-machine/portable-type/portable-type.webp',
   hBeam: '/products/thumbs/peb-machinery/h-beam/h-beam-welding-machine-ptw.webp',
   sawGantry: '/products/thumbs/peb-machinery/saw-gantry-welding-machine/saw-gantry-welding-machine.webp',
@@ -537,7 +537,7 @@ export const productTree: Node[] = [
       {
         slug: 'gantry-type',
         name: 'Gantry Type',
-        img: '/products/series/gantry-type/hero.jpg',
+        img: '/products/series/gantry-type/hero-studio.jpg',
         highlights: [['Speed', '0–12000 mm/min'], ['Accuracy', '±0.03 mm/3mtr'], ['Source', 'Hypertherm']],
         lists: [{
           title: 'Features', items: [
@@ -564,7 +564,7 @@ export const productTree: Node[] = [
       {
         slug: 'table-type',
         name: 'Table Type',
-        img: '/products/series/table-type/hero.jpg',
+        img: '/products/series/table-type/hero-studio.jpg',
         highlights: [['Track width', '2500 mm & above'], ['Track length', '4000 mm & above'], ['Controller', 'FLSK 2300B']],
         lists: [{
           title: 'Mechanical Parts', items: [
@@ -666,8 +666,8 @@ export const productTree: Node[] = [
   {
     slug: 'panel-bender',
     name: 'Panel Bender',
-    img: '/products/series/panel-bender/hero.jpg',
-    imgs: ['/products/series/panel-bender/hero.jpg', IMG.panel2, IMG.panel3],
+    img: '/products/series/panel-bender/hero-studio.jpg',
+    imgs: ['/products/series/panel-bender/hero-studio.jpg', IMG.panel2, IMG.panel3],
     desc: ["Panel Bender adopts universal bending die, which can complete bending of various shapes with only one set of die, and users don't need to customize another die. The equipment can easily meet the requirements of arc, dead edge, return, closed and other complex sheet metal bending."],
     highlights: [['Bend speed', '0.2 s/bend'], ['Bend width', 'Up to 2500 mm'], ['Bend height', '170 mm']],
     tables: [{
