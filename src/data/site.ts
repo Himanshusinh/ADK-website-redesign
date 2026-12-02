@@ -194,11 +194,11 @@ export const productTree: Node[] = [
         img: IMG.sheetLaser,
         children: [
           {
-            ...series('es-series', 'ES Series', '/products/series/e-ii/hero-fibercut.jpg', 'Single-platform fiber laser cutting machine.'),
+            ...series('es-series', 'ES Series', '/products/series/e-ii/hero-fibercut-4k.jpg', 'Single-platform fiber laser cutting machine.'),
             sheetOnRequest: false,
-            heroImg: '/products/series/e-ii/hero-fibercut.jpg',
+            heroImg: '/products/series/e-ii/hero-fibercut-4k.jpg',
             heroFit: 'contain',
-            imgs: ['/products/series/e-ii/hero-fibercut.jpg', '/products/series/e-ii/side.jpg'],
+            imgs: ['/products/series/e-ii/hero-fibercut-4k.jpg', '/products/series/e-ii/side.jpg'],
             highlights: [['Working area', '3000 × 1500 mm'], ['Speed', '120 m/min'], ['Accuracy', '±0.03 mm'], ['Machine capacity', 'Up to 12 kw']],
             samples: ['/products/series/gh-series/sample1.webp'],
             features: [
@@ -740,10 +740,10 @@ export const lineup = [
  * `img` then becomes its poster frame. `fit: 'contain'` keeps a studio render on black whole; `fit: 'frame'` shows a small factory photo whole with feathered edges (give its `ratio`).
  */
 export const heroSlides: { name: string; href: string; img: string; video?: string; verb: 0 | 1 | 2; pos?: string; fit?: 'contain' | 'frame'; ratio?: number }[] = [
-  { name: 'Fiber Laser Cutting', href: productHref('fiber-laser-cutting-machine'), img: '/home/hero/laser-fibercut.jpg', verb: 0, fit: 'contain' },
-  { name: 'CNC Press Brake', href: productHref('cnc-press-brake-machine'), img: '/home/hero/press-brake-factory.jpg', verb: 1, pos: '40% 50%' },
-  { name: 'Laser Welding', href: productHref('fiber-laser-welding-machine-main'), img: '/home/hero/welding.jpg', verb: 2, pos: '78% 55%' },
-  { name: 'Shearing Machine', href: productHref('shearing-machine'), img: '/home/hero/shearing.jpg', verb: 0, fit: 'frame', ratio: 1052 / 622 },
+  { name: 'Fiber Laser Cutting', href: productHref('fiber-laser-cutting-machine'), img: '/home/hero/laser-fibercut-landing.jpg', verb: 0, pos: '72% 50%' },
+  { name: 'CNC Press Brake', href: productHref('cnc-press-brake-machine'), img: '/home/hero/press-brake-landing.jpg', verb: 1, pos: '40% 50%' },
+  { name: 'Laser Welding', href: productHref('fiber-laser-welding-machine-main'), img: '/home/hero/welding-adk-full.jpg', verb: 2, pos: '72% 50%' },
+  { name: 'Shearing Machine', href: productHref('shearing-machine'), img: '/home/hero/shearing-landing.jpg', verb: 0, pos: '72% 50%' },
 ];
 
 /** Home "machine range" explorer: tab label, category, and (optionally) the product whose specs represent it. */
