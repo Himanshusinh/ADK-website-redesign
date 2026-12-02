@@ -24,7 +24,7 @@ const legacy: Record<string, string> = {
 };
 
 // series dropped from the sheet-metal range in the 2026-09 revision
-const retired = ['ln-ii-series', 'ga-pro-series', 'mb-series'];
+const retired = ['ln-ii-series', 'ga-pro-series', 'mb-series', 'gv-series'];
 
 const nextConfig: NextConfig = {
   images: {
@@ -38,6 +38,10 @@ const nextConfig: NextConfig = {
     return [
       { source: '/products/e-ii-series', destination: '/products/es-series', permanent: true },
       { source: '/products/ln-series', destination: '/products/s-series', permanent: true },
+      { source: '/products/lnr-series', destination: '/products/es-r-series', permanent: true },
+      { source: '/products/gar-series', destination: '/products/c-r-series', permanent: true },
+      { source: '/products/lf1800-series', destination: '/products/adk1800-series', permanent: true },
+      { source: '/products/m3015g-series', destination: '/products/adk3015g-series', permanent: true },
       { source: '/products/ga-series', destination: '/products/c-series', permanent: true },
       { source: '/products/gh-series', destination: '/products/d-series', permanent: true },
       ...Object.entries(legacy).map(([from, to]) => ({ source: `/${from}.php`, destination: to, permanent: true })),

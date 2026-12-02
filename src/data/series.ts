@@ -319,97 +319,11 @@ export const seriesExtras: Record<string, Partial<Node>> = {
       },
     ],
   },
-  'gv-series': {
-    apps: ['Electrical Cabinets & Enclosures', 'Construction Machinery', 'Sheet Metal Fabrication', 'Automotive Manufacturing', 'Elevator Manufacturing', 'Kitchenware & Cabinetry'],
-    sheetOnRequest: false,
-    heroImg: '/products/series/gv-series/hero.jpg',
-    heroVideo: '/video/gv-hero.mp4',
-    highlights: [['Max acceleration', '3G'], ['Max rapid speed', '200 m/min'], ['Positioning accuracy', '±0.03 mm'], ['Repeat accuracy', '±0.02 mm']],
-    features: [
-      {
-        title: '3G ultra-high-speed fiber laser cutting',
-        text: 'The optimized combination of 3G acceleration and 10 Hz low-pass filtering delivers rapid traverse up to 200 m/min, for faster cutting of the same sheet.',
-        img: '/products/series/gv-series/f1.jpg',
-        ratio: 1.9,
-        layout: 'split',
-        stats: [['3', 'G', 'Max acceleration'], ['10', 'Hz', 'Low-pass filter'], ['200', 'm/min', 'Max rapid speed']],
-      },
-      {
-        title: 'Optimized cutting paths',
-        text: 'Corner paths are optimized to cut idle travel and ineffective movement, lifting overall processing efficiency by more than 50%.',
-        img: '/products/series/gv-series/f1.jpg',
-        videos: ['/video/gv-path-a.mp4', '/video/gv-path-b.mp4'],
-      },
-      {
-        title: 'High-stability structure for high-speed cutting',
-        text: 'Core components use a German-engineered structural design — from the bed to the beam and transmission, every detail supports high-speed motion.',
-        img: '/products/series/gv-series/f2.jpg',
-        ratio: 2.3,
-      },
-      {
-        title: 'Lightweight hollow honeycomb beam',
-        text: 'A high specific-stiffness design arrived at by topology optimization: more torsional stiffness at the same weight, or the same stiffness for less weight.',
-        img: '/products/series/gv-series/f3.jpg',
-        ratio: 1.9,
-        layout: 'split',
-        stats: [['18', '%', 'More torsional stiffness at the same weight'], ['25', '%', 'Weight reduction at the same stiffness']],
-      },
-      {
-        title: 'Low-centre-of-gravity heavy-duty bed',
-        text: 'Widened side ribs improve bending and torsion resistance, and a mortise-and-tenon integral welding process removes the micro-deformation that stress release would otherwise cause.',
-        img: '/products/series/gv-series/f7.jpg',
-        ratio: 2.3,
-      },
-      {
-        title: 'BLT intelligent laser cutting head',
-        text: 'Narrower kerf and a smaller heat-affected zone. Full-body water cooling covers over 90% of the optical path, suppressing thermal drift.',
-        img: '/products/series/gv-series/f4.jpg',
-        ratio: 1.9,
-        layout: 'split',
-        stats: [['90', '%+', 'Of the optical path water-cooled']],
-      },
-      {
-        title: 'High-speed high-torque servo motor',
-        text: 'Up to 300% torque output, 5000 rpm peak speed and 136.6 kg·cm² of rotor inertia give instantaneous, precise response.',
-        img: '/products/series/gv-series/f5.jpg',
-        ratio: 2.3,
-        stats: [['300', '%', 'Torque output'], ['5000', 'rpm', 'Peak speed'], ['136.6', 'kg·cm²', 'Rotor inertia']],
-      },
-      {
-        title: 'German-style integrated reducer',
-        text: 'Output shaft and gear are integrated and optimized, with key components in 42CrMo alloy steel for rigidity and a longer service life.',
-        img: '/products/series/gv-series/f6.jpg',
-        ratio: 2.3,
-      },
-      {
-        title: 'Automatic loading for high-speed production',
-        text: 'Connects to loading and unloading systems for fully automated processing, reducing how much labour the line needs.',
-        img: '/products/series/gv-series/f2.jpg',
-        video: '/video/gv-loading.mp4',
-        ratio: 1.78,
-      },
-    ],
-    samples: ['/products/series/ga-series/sample1.webp'],
-    tables: [
-      {
-        title: 'Technical Parameters',
-        head: ['Model', 'ADK 3015 GV', 'ADK 6520 GV'],
-        rows: [
-          ['Processing format', '3050*1530mm', '4050*2030mm'],
-          ['Laser power', '12KW'],
-          ['Max X/Y axis speed', '200m/min'],
-          ['X/Y axis positioning accuracy', '±0.03mm'],
-          ['X/Y axis repeat positioning accuracy', '±0.02mm'],
-          ['Max cutting acceleration / low-pass filtering', '3G / 10Hz'],
-          ['Max table load capacity', '1200kg', '2300kg'],
-        ],
-      },
-    ],
-  },
   's-series': {
     sheetOnRequest: false,
     // ADK's own render, composited onto a dark studio stage (machine.webp + backdrop)
-    heroImg: '/products/series/ln-series/s-series.jpg',
+    heroImg: '/products/series/ln-series/s-series-fibercut.jpg',
+    heroFit: 'contain',
     reveal: { value: '1.5G', label: 'Maximum acceleration', img: '/products/series/ln-series/reveal.webp' },
     highlights: [['Maximum acceleration', '1.5G'], ['Dry running speed', '120 m/min'], ['Positioning accuracy', '±0.05 mm'], ['Repeat accuracy', '±0.03 mm']],
     features: [
@@ -494,7 +408,8 @@ export const seriesExtras: Record<string, Partial<Node>> = {
   },
   'd-series': {
     sheetOnRequest: false,
-    heroImg: '/products/series/gh-series/hero.webp',
+    heroImg: '/products/series/gh-series/d-series-fibercut.jpg',
+    heroFit: 'contain',
     features: [
       {
         title: 'Enhanced processing capability for thick sheets',
@@ -581,29 +496,29 @@ export const seriesExtras: Record<string, Partial<Node>> = {
       },
     ],
   },
-  'lnr-series': {
+  'es-r-series': {
     apps: ['Elevator Manufacturing', 'Automobile Manufacturing', 'Engineering Machinery', 'Fitness Equipment', 'Oil Pipelines', 'Sheet Metal Processing'],
     sheetOnRequest: false,
-    heroImg: '/products/series/lnr-series/hero.jpg',
+    heroImg: '/products/series/es-r-series/hero.jpg',
     features: [
       {
         title: 'Economical and practical',
         text: 'One device meets the dual requirements of cutting pipes and sheets, saving costs and space.',
-        img: '/products/series/lnr-series/f2.jpg',
+        img: '/products/series/es-r-series/f2.jpg',
         ratio: 2.37,
       },
       {
         title: 'Intelligent operating system',
         text: 'User-friendly interface, powerful system functions, easy deployment, and convenient operation, significantly lowering the human entry threshold.',
-        img: '/products/series/lnr-series/f3.jpg',
+        img: '/products/series/es-r-series/f3.jpg',
         ratio: 2.37,
       },
     ],
-    samples: ['/products/series/lnr-series/sample1.png'],
+    samples: ['/products/series/es-r-series/sample1.png'],
     tables: [
       {
         title: 'Technical Parameters',
-        head: ['Model', 'LF3015LNR', 'LF6025LNR'],
+        head: ['Model', 'LF3015ES-R', 'LF6025ES-R'],
         rows: [
           ['Working area', '3050*1530mm', '6050*2530mm'],
           ['Laser power', '1000W/2000W/3000W/4000W(Optional)', '1000W/2000W/3000W/4000W/12000W(Optional)'],
@@ -616,35 +531,35 @@ export const seriesExtras: Record<string, Partial<Node>> = {
       },
     ],
   },
-  'gar-series': {
+  'c-r-series': {
     apps: ['Elevator Manufacturing', 'Automobile Manufacturing', 'Engineering Machinery', 'Fitness Equipment', 'Oil Pipelines', 'Sheet Metal Processing'],
     sheetOnRequest: false,
-    heroImg: '/products/series/gar-series/hero.jpg',
+    heroImg: '/products/series/c-r-series/hero.jpg',
     features: [
       {
         title: 'Dual workstation exchange table',
         text: '20-second rapid exchange of dual workstation platforms greatly reduces standby time, significantly improves production efficiency, and saves labor costs.',
-        img: '/products/series/gar-series/f1.jpg',
+        img: '/products/series/c-r-series/f1.jpg',
         ratio: 2.37,
       },
       {
         title: 'Sheet-tube dual cutting',
         text: 'Combines sheet and tube cutting functions into one, easily handling diverse processing needs. Small footprint, low investment, truly worry-free and labor-saving.',
-        img: '/products/series/gar-series/f2.jpg',
+        img: '/products/series/c-r-series/f2.jpg',
         ratio: 2.373,
       },
       {
         title: 'Intelligent operating system',
         text: 'User-friendly interface, powerful system functions, easy deployment, and convenient operation, significantly lowering the human entry threshold.',
-        img: '/products/series/gar-series/f3.jpg',
+        img: '/products/series/c-r-series/f3.jpg',
         ratio: 2.37,
       },
     ],
-    samples: ['/products/series/lnr-series/sample1.png'],
+    samples: ['/products/series/es-r-series/sample1.png'],
     tables: [
       {
         title: 'Technical Parameters',
-        head: ['Model', 'LF8025GAR', 'LF6025GAR', 'LF4020GAR', 'LF3015GAR'],
+        head: ['Model', 'LF8025C-R', 'LF6025C-R', 'LF4020C-R', 'LF3015C-R'],
         rows: [
           ['Working area', '8050*2530mm', '6050*2530mm', '4050*2030mm', '3050*1530mm'],
           ['Laser power', '12000W/1500W/2000W/ 3000W/4000W/6000W', '12000W/1500W/2000W/ 3000W/4000W/6000W', '12000W/1500W/2000W/ 3000W/4000W/6000W', '1500W/2000W/3000W/ 4000W/6000W'],
@@ -657,28 +572,28 @@ export const seriesExtras: Record<string, Partial<Node>> = {
       },
     ],
   },
-  'lf1800-series': {
+  'adk1800-series': {
     sheetOnRequest: false,
-    heroImg: '/products/series/lf1800-series/hero.jpg',
+    heroImg: '/products/series/adk1800-series/hero.jpg',
     features: [
       {
         title: 'Japan imported Yaskawa robot arm',
         text: 'Utilizing JJapan imported Yaskawa robot arm for stability and efficiency.',
-        img: '/products/series/lf1800-series/f1.jpg',
+        img: '/products/series/adk1800-series/f1.jpg',
         ratio: 2.373,
       },
       {
         title: 'Precise and Flexible Cutting',
         text: 'Supports 360-degree cutting, capable of accurately cutting non-standard shaped materials.',
-        img: '/products/series/lf1800-series/f2.jpg',
+        img: '/products/series/adk1800-series/f2.jpg',
         ratio: 2.37,
       },
     ],
-    samples: ['/products/series/lf1800-series/sample1.jpg'],
+    samples: ['/products/series/adk1800-series/sample1.jpg'],
     tables: [
       {
         title: 'Technical Parameters',
-        head: ['Machine model', 'LF1800'],
+        head: ['Machine model', 'ADK1800'],
         rows: [
           ['Laser power', '1000W/1500W/2000W/3000W/4000W'],
           ['Capacity', '3KW'],
@@ -689,35 +604,35 @@ export const seriesExtras: Record<string, Partial<Node>> = {
       },
     ],
   },
-  'm3015g-series': {
+  'adk3015g-series': {
     apps: ['Automotive Manufacturing', 'Aerospace', 'Prototype Mold Making', 'Rail Transportation', 'Engineering Machinery'],
     sheetOnRequest: false,
-    heroImg: '/products/series/m3015g-series/hero.jpg',
+    heroImg: '/products/series/adk3015g-series/hero.jpg',
     features: [
       {
         title: 'Good dynamic performance',
         text: 'Rotation Worktable with Single Rotation Time < 3s, Single Column Cutting Time Within 50 Seconds',
-        img: '/products/series/m3015g-series/f1.jpg',
+        img: '/products/series/adk3015g-series/f1.jpg',
         ratio: 1.778,
       },
       {
         title: 'Independently developed three-dimensional five-axis linked cutting head',
         text: 'Combining optical principles, mathematical algorithms, etc., it can achieve N*360° rotation, ±135° swing. Stable optical characteristics, 360-degree collision prevention to protect the cutting head safety.',
-        img: '/products/series/m3015g-series/f2.jpg',
+        img: '/products/series/adk3015g-series/f2.jpg',
         ratio: 2.37,
       },
       {
         title: 'Safety and Reliability',
         text: 'Incorporates safety features like safety light curtains, external protective covers, monitoring devices, observation windows, ensuring operator safety.',
-        img: '/products/series/m3015g-series/f3.jpg',
+        img: '/products/series/adk3015g-series/f3.jpg',
         ratio: 1.778,
       },
     ],
-    samples: ['/products/series/m3015g-series/sample1.jpg'],
+    samples: ['/products/series/adk3015g-series/sample1.jpg'],
     tables: [
       {
         title: 'Technical Parameters',
-        head: ['Model', 'GKS-M3015G', 'GKS-M3122G', 'GKS-M4025G'],
+        head: ['Model', 'GKS-ADK3015G', 'GKS-M3122G', 'GKS-M4025G'],
         rows: [
           ['Distance', 'X axis≥3000mm、Y axis≥1500mm 、 Z axis≥650mm', 'X axis≥3100mm、Y axis≥2200mm 、 Z axis≥650mm', 'X axis≥4000mm、Y axis≥2500mm 、 Z axis≥750mm'],
           ['Speed', 'X/Y/Z axis ≥100m/min', 'X/Y/Z axis ≥100m/min', 'X/Y/Z axis ≥80m/min'],
@@ -735,7 +650,8 @@ export const seriesExtras: Record<string, Partial<Node>> = {
   },
   'handheld-laser-welding-machine': {
     sheetOnRequest: false,
-    heroImg: '/products/series/handheld-laser-welding-machine/hero.jpg',
+    heroImg: '/products/series/handheld-laser-welding-machine/hero-adk.jpg',
+    heroFit: 'contain',
     features: [
       {
         title: 'One Against Three',
@@ -760,7 +676,8 @@ export const seriesExtras: Record<string, Partial<Node>> = {
   },
   'handheld-laser-cleaning-machine': {
     sheetOnRequest: false,
-    heroImg: '/products/series/handheld-laser-cleaning-machine/hero.jpg',
+    heroImg: '/products/series/handheld-laser-cleaning-machine/hero-adk.jpg',
+    heroFit: 'contain',
     features: [
       {
         title: 'Easy to operate',
@@ -1130,3 +1047,7 @@ export const seriesExtras: Record<string, Partial<Node>> = {
 seriesExtras['ln-series'] = seriesExtras['s-series'];
 seriesExtras['ga-series'] = seriesExtras['c-series'];
 seriesExtras['gh-series'] = seriesExtras['d-series'];
+seriesExtras['lnr-series'] = seriesExtras['es-r-series'];
+seriesExtras['gar-series'] = seriesExtras['c-r-series'];
+seriesExtras['lf1800-series'] = seriesExtras['adk1800-series'];
+seriesExtras['m3015g-series'] = seriesExtras['adk3015g-series'];
